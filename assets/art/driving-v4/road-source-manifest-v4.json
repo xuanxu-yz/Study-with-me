@@ -1,0 +1,75 @@
+{
+  "version": 4,
+  "scope": "road landscape and ground motion only",
+  "fixedCarSource": "dist/assets/art/driving-v2/car-rear-v2.png",
+  "fixedCarBox": {
+    "x": 235.9192,
+    "y": 605.036187279152,
+    "width": 243.0252,
+    "height": 274.79881272084805
+  },
+  "periods": [
+    "day",
+    "dusk",
+    "night"
+  ],
+  "weather": "sunny",
+  "assets": [
+    {
+      "id": "draft",
+      "method": "built-in image_gen",
+      "source": "/Users/xiongmaodefan/.codex/generated_images/01a21c40-2a73-76e3-8839-d45cea40020d/exec-f1332e00-02a6-47a1-9755-ad1cd33c5edd.png",
+      "saved": "work/v4/road/static-draft-v4.png",
+      "reference_role": [
+        {
+          "path": "dist/assets/art/driving-v2/car-rear-v2.png",
+          "role": "fixed car identity / pitch / wheel reference"
+        }
+      ],
+      "prompt": "Use case: compositing. Create one polished static landscape draft for the LEFT portrait pane of a cozy pixel-art driving game, aspect 710 wide x941 high. Image 1 is the exact existing transparent car: KEEP this baby-blue convertible and its three occupants, identity, rear-view angle, elevated pitch, wheels and shape unchanged. Integrate that exact car at bottom center x=50.3%, bottom tire contact y=93.5%, car alpha-bound width34.2% of canvas. Camera is locked above/behind car looking forward down its longitudinal axis. The ground perspective must match this elevated view of the cabin and tires naturally.\nLandscape: clean softly detailed Japanese pixel art, medium visible pixels, low/moderate saturation. Beautiful sunny coastal drive, open blue sea on RIGHT, low silver coastal guardrail to right, distant hazy blue mountain headland, softly clouded sky. On LEFT irregular gentle low green slopes, little white/pale pink flowers, occasional palms with organic irregular spacing and different heights. Near road is a perfectly straight segment under the car so the wheels point along the roadway; only the very far road takes a VERY gentle bend following the coast. Do not make dramatic winding road. Near lane center aligned at x50.3%, white center divider RIGHT of the car. Matte pale blue-grey asphalt, narrow light warm shoulders. Strong credible sense of terrain, soft grounding tire shadow. Foreground grass/flowers on left do not overgrow road. Frame should contain sky, headland, sea and foreground, without empty black. Horizon roughly y45% so background is generous and highercamera agrees with car. No other vehicles, people, houses, billboards, road text. No text except the car's existing plate. Preserve existing car and characters exactly; do not repaint face.",
+      "transparent": false
+    },
+    {
+      "id": "horizon",
+      "method": "built-in image_gen",
+      "source": "/Users/xiongmaodefan/.codex/generated_images/01a21c40-2a73-76e3-8839-d45cea40020d/exec-f5266720-9e44-42fb-af13-917a2400e0e0.png",
+      "saved": "dist/assets/art/driving-v4/horizon-v4.png",
+      "reference_role": [
+        {
+          "path": "work/v4/road/static-draft-v4.png",
+          "role": "style and layout reference"
+        }
+      ],
+      "prompt": "Use case: precise-object-edit. Asset type: pixel-art game environment horizon/background atlas. Image1 is the approved coastal-drive draft style reference. Create a 3-column, 1-row triptych of THREE IDENTICAL REGISTERED CAMERA sky/mountain/sea plates for the same coastal drive: column1 sunny DAY, column2 clear SUNSET, column3 clear NIGHT. Each cell portrait aspect710:941, fullsheet wide aspect2.26:1. Exact same cloud layout/mountain silhouette/sea horizon position across cells. Horizon at y43% of each cell. Scene has airy sky upper43%, low distant blue-green mountain headland along far LEFT reaching toward middle, open sea across bottom57% and RIGHT. Gentle distant coast on left fading into haze, sea stretches to foreground right.\nREMOVE the car, road, all foreground land, all grass/flowers/palms, guardrail, large trees, shadows and road markings entirely. Bottom half is ONLY open sea; dynamic ground will be rendered over this in game. No distinct static foreground coast formations. Fine Japanese pixel-art raster style, clean clustered square pixels, low/moderate saturation, matching draft. Day bright powderblue sky/soft white clouds/cool blue sea; sunset muted coral clouds lavender sky warm sea WITHOUT visible sun disk (game animates it); night deep navyblue sky gentle small stars no moon, quiet teal navy sea. No people, text, gridlines or cell gutters. No logos. Do not include anything from the car.",
+      "transparent": false
+    },
+    {
+      "id": "ground_tiles",
+      "method": "built-in image_gen",
+      "source": "/Users/xiongmaodefan/.codex/generated_images/01a21c40-2a73-76e3-8839-d45cea40020d/exec-5caff7fd-ce80-4cfc-bc49-4e1894761c31.png",
+      "saved": "dist/assets/art/driving-v4/ground-tiles-v4.png",
+      "reference_role": [
+        {
+          "path": "work/v4/road/static-draft-v4.png",
+          "role": "style and layout reference"
+        }
+      ],
+      "prompt": "Use case: stylized-concept. Asset type: seamless top-down game ground texture atlas for cozy pixel-art coastal driving. 3 columns by3rows of square equal-size cells, no gutters, no labels. Columns: 1 matte pale bluegrey fine-grained ASPHALT, NO stripes or marks; 2 soft muted moss/lime GRASS SOIL, tiny naturally irregular blades/moss texture, NO flowers or shrubs; 3 light warm sandy/beige gravel SHOULDER. Rows same exact material pattern under clear DAY, warm pink/lavender SUNSET, blue moonless NIGHT. Every individual square is perfectly seamless tileable left/right and top/bottom; no border, no fade/vignette; homogeneous continuous repeating ground. Orthographic straight DOWN map view, no perspective, no horizon, no distinct objects/shadows. Fine coherent Japanese pixel game art with crisp small clustered square pixels matching reference coastal drive. Moderate saturation, fresh airy colors, comfortable study game. Grass must have organic small flecks, not checker or strong geometric pattern. Do not include grass taller than ground, palms, flowers, animals, roadlines, stones larger than a few pixels. Each cell must fill its entire square with material.",
+      "transparent": false
+    },
+    {
+      "id": "plants",
+      "method": "built-in image_gen",
+      "source": "/Users/xiongmaodefan/.codex/generated_images/01a21c40-2a73-76e3-8839-d45cea40020d/exec-8983294f-c012-46ee-a3dd-2c40f5f19271.png",
+      "saved": "dist/assets/art/driving-v4/plant-sway-v4.png",
+      "reference_role": [
+        {
+          "path": "work/v4/road/static-draft-v4.png",
+          "role": "style and layout reference"
+        }
+      ],
+      "prompt": "Use case: stylized-concept. Asset type: genuine TRANSPARENT PNG sprite animation atlas of coastal plants for Japanese pixel-art game. 4 columns x4 rows EXACTLY, equal square cells, no labels/gutters. Each row is ONE plant, four independently DRAWN CONSECUTIVE very subtle wind-sway keyframes. Row1 tall graceful fan palm with thin brown textured trunk; row2 shorter slightly leaning palm, lower asymmetrical canopy; row3 low natural white daisy and pale pink flower GRASS CLUMP; row4 compact rounded wild coastal green shrub with little pale flowers. Crisp finely clustered pixels matching the reference image style, restrained fresh natural greens and soft pastel flowers. All rows actual transparent background with no grey checkerboard, no groundplate or castshadow. Each plant centered within cell, root at EXACT cellx50%, celly92%; entire plant fits inside cell with 5% margin. Within each row, trunk stem roots and lowest15% MUST BE IDENTICAL in all4frames. Only the foliage/upperstems/leaves change subtly: first neutral, second gently left, third neutral, fourth gently right; maximum 2% displacement, natural wind, no rotation of wholeplant. All frames same height/scale, no camera shift. Tallpalms fill80%cellheight; lowflower/shrub still samepixelscale independently, fill50–60%cellheight near bottom. Give nice organic leaf shapes, no symmetric repetitive diagram, no planterpot, no people/animals/water. Actual alpha transparency.",
+      "transparent": true
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "name": "weather-rain",
+    "src": "assets/environment/rain-frames-v2.png",
+    "columns": 4,
+    "rows": 4,
+    "count": 16,
+    "width": 192,
+    "height": 256,
+    "fps": 12,
+    "loop": true
+  },
+  {
+    "name": "weather-snow",
+    "src": "assets/environment/snow-frames-v2.png",
+    "columns": 4,
+    "rows": 4,
+    "count": 16,
+    "width": 192,
+    "height": 256,
+    "fps": 8,
+    "loop": true
+  },
+  {
+    "name": "weather-glass",
+    "src": "assets/environment/glass-frames-v2.png",
+    "columns": 4,
+    "rows": 4,
+    "count": 16,
+    "width": 192,
+    "height": 256,
+    "fps": 6,
+    "loop": true
+  },
+  {
+    "name": "weather-ripples",
+    "src": "assets/environment/ripples-frames-v2.png",
+    "columns": 4,
+    "rows": 4,
+    "count": 16,
+    "width": 192,
+    "height": 256,
+    "fps": 6,
+    "loop": true
+  }
+]

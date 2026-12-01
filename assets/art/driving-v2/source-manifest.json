@@ -1,0 +1,117 @@
+{
+  "mode": "built-in image_gen",
+  "created": "2026-11-28",
+  "assets": [
+    {
+      "id": "road-base-v2",
+      "path": "/Users/xiongmaodefan/.codex/generated_images/01a21c40-2a73-76e3-8839-d45cea40020d/exec-70dd81ed-607f-4e38-8ae0-2a9ffeb1e128.png",
+      "output": "assets/art/driving-v2/road-base-v2.png",
+      "transparent": false,
+      "references": [
+        "/Users/xiongmaodefan/Documents/ChatGPT/写作/study-with-me/dist/assets/art/together-listening.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Production pixel-art driving BACKGROUND PLATE. Edit only the LEFT 42.5 percent coastal road panel in this full 16:9 reference. Keep its EXACT locked camera: low horizon/road vanishing point around x=24% full width,y=65% full height, blue ocean to the road's RIGHT, land and palm-tree side to the road's LEFT. Preserve the original delicate pixel clusters, blue sea, far headland, sky/cloud palette and clean modest saturation. In the LEFT panel REMOVE every palm tree, trunk and palm shadow, leaving the grassy flower-lined roadside clear so separately animated palm billboards can be placed later. REMOVE every white broken lane dash from the roadway, leaving perfectly clean blue-grey asphalt. Keep the two thin solid road-edge lines and road perspective exactly. No vehicle or people on the LEFT. No UI or text. The RIGHT reference panel with the three people in the convertible should remain untouched; it is only there as a layout reference and will not be used from this output. Do NOT move the dividing line. Do not add a sun or moon."
+    },
+    {
+      "id": "car-rear-v2",
+      "path": "/Users/xiongmaodefan/.codex/generated_images/01a21c40-2a73-76e3-8839-d45cea40020d/exec-937caf21-8534-4e77-86b0-173bd3a74826.png",
+      "output": "assets/art/driving-v2/car-rear-v2.png",
+      "transparent": true,
+      "references": [
+        "/Users/xiongmaodefan/Documents/ChatGPT/写作/study-with-me/dist/assets/art/chibi-atlas.png",
+        "/var/folders/0h/8pgysykd56xfrdzn01lxr87r0000gn/T/codex-clipboard-64aa343b-a9db-4ba4-885c-f7796bdad499.png"
+      ],
+      "prompt": "Use case: compositing. Production pixel-game isolated vehicle sprite on TRUE TRANSPARENT background. Image 1 is ONLY the chibi-character identity/style reference (Jennifer blonde bob/red glasses/beige hoodie, Qing long black hair/white coat/silver hoop earrings, Minato curly untied brown hair/green cream varsity jacket). Image 2 is ONLY the REQUIRED CAR HEADING AND CHASE CAMERA reference. Render one baby-blue open-top convertible with three cute 2.2-head-tall chibi occupants. CRITICAL we view the vehicle from ELEVATED BEHIND, looking along its length towards the road ahead at the TOP of the picture. We see the REAR end and rear license plate nearest us at bottom, the hood/front windshield far away at top; its long axis is near VERTICAL, front points upward with only a very slight lean to image-right. This is absolutely NOT a broadside car or a car facing the viewer. Preserve accurate axle/wheel orientation and ergonomic seats. Driver Qing in FRONT LEFT seat, empty front passenger seat. Back seats Minato on image-left and Jennifer on image-right (sea-side), all primarily viewed from behind with only small side faces. All wear seatbelts. Qing hands on steering wheel; loose hair/clothing same identity. Two visible rear wheels and tail lamps. Small four-leaf-clover badge at center of rear trunk; rear license plate EXACT lower-case text: 'run with me'. Fresh refined 2-to-3-pixel cluster pixel art to match the chibi atlas, subtle shading, no 3D smoothing. Keep transparent padding around entire car including wheels and heads. No road, no sky, no ocean, no standalone cast shadow or ground, no decorative UI. One single complete sprite only."
+    },
+    {
+      "id": "palm-v2",
+      "path": "/Users/xiongmaodefan/.codex/generated_images/01a21c40-2a73-76e3-8839-d45cea40020d/exec-44843287-dc9f-4560-8cfd-b4a8ae178d18.png",
+      "output": "assets/art/driving-v2/palm-v2.png",
+      "transparent": true,
+      "references": [
+        "/Users/xiongmaodefan/Documents/ChatGPT/写作/study-with-me/dist/assets/art/together-listening.png"
+      ],
+      "prompt": "Use case: background-extraction. Isolated pixel-art palm tree sprite on TRUE TRANSPARENT background. Take the large foreground palm from the LEFT side of the reference coastal road scene as the exact pixel craft/color reference. Render one complete tall slender coastal palm tree, entire olive-green canopy and ochre trunk visible, from roadside eye-level perspective. No roots/ground/grass, no sky/ocean/road, no people, no shadows cast outside the sprite, no text. Canopy graceful to both sides, trunk vertical with slight natural bend. Low-medium saturation soft sunlight; fine crisp stepped pixel clusters about 2-3 pixels as in the source, no smooth vector or 3D. Lots of transparent padding. Full-height tree centered, no cut-off leaves."
+    },
+    {
+      "id": "right-listening-v2",
+      "path": "/Users/xiongmaodefan/.codex/generated_images/01a21c40-2a73-76e3-8839-d45cea40020d/exec-6930f45f-46cf-4cb5-8cdd-fb10d9c92afa.png",
+      "output": "assets/art/driving-v2/right-listening-v2.png",
+      "transparent": true,
+      "references": [
+        "/Users/xiongmaodefan/Documents/ChatGPT/写作/study-with-me/dist/assets/art/together-listening.png"
+      ],
+      "prompt": "Use case: background-extraction. Precise game FOREGROUND cutout with TRUE TRANSPARENT background. Keep the full 16:9 canvas and exact camera/crop/positions of the reference. Make the entire LEFT 42.5% of canvas transparent. On the RIGHT preserve the THREE PEOPLE, their existing exact poses/expressions/hair/clothes, seatbelts, all tan car seats, the complete baby-blue convertible's windshield frame, body, dashboard, steering wheel and mirror. Remove ONLY every visible sky/cloud/ocean pixel from behind and BETWEEN people/hair/car, leaving true alpha in all outdoor window/open-air areas. The cutout must be perfectly still and registered: do not change character scale, camera, perspective, facial identity, or the car's geometry. No ocean, sky, glass reflection, UI or labels baked into transparent background. This is a foreground matte extraction, not a redesign or new illustration. Keep original pixel texture/precision."
+    },
+    {
+      "id": "right-watching-v2",
+      "path": "/Users/xiongmaodefan/.codex/generated_images/01a21c40-2a73-76e3-8839-d45cea40020d/exec-64fbb833-07ed-4a1f-aba8-f6a0520448da.png",
+      "output": "assets/art/driving-v2/right-watching-v2.png",
+      "transparent": true,
+      "references": [
+        "/Users/xiongmaodefan/Documents/ChatGPT/写作/study-with-me/dist/assets/art/together-watching.png"
+      ],
+      "prompt": "Use case: background-extraction. Precise game FOREGROUND cutout with TRUE TRANSPARENT background. Keep the full 16:9 canvas and exact camera/crop/positions of the reference. Make the entire LEFT 42.5% of canvas transparent. On the RIGHT preserve the THREE PEOPLE, their existing exact poses/expressions/hair/clothes, seatbelts, all tan car seats, the complete baby-blue convertible's windshield frame, body, dashboard, steering wheel and mirror. Remove ONLY every visible sky/cloud/ocean pixel from behind and BETWEEN people/hair/car, leaving true alpha in all outdoor window/open-air areas. The cutout must be perfectly still and registered: do not change character scale, camera, perspective, facial identity, or the car's geometry. No ocean, sky, glass reflection, UI or labels baked into transparent background. This is a foreground matte extraction, not a redesign or new illustration. Keep original pixel texture/precision."
+    },
+    {
+      "id": "right-resting-v2",
+      "path": "/Users/xiongmaodefan/.codex/generated_images/01a21c40-2a73-76e3-8839-d45cea40020d/exec-0808049a-878a-449b-bad7-14a09e9ac979.png",
+      "output": "assets/art/driving-v2/right-resting-v2.png",
+      "transparent": true,
+      "references": [
+        "/Users/xiongmaodefan/Documents/ChatGPT/写作/study-with-me/dist/assets/art/together-resting.png"
+      ],
+      "prompt": "Use case: background-extraction. Precise game FOREGROUND cutout with TRUE TRANSPARENT background. Keep the full 16:9 canvas and exact camera/crop/positions of the reference. Make the entire LEFT 42.5% of canvas transparent. On the RIGHT preserve the THREE PEOPLE, their existing exact poses/expressions/hair/clothes, seatbelts, all tan car seats, the complete baby-blue convertible's windshield frame, body, dashboard, steering wheel and mirror. Remove ONLY every visible sky/cloud/ocean pixel from behind and BETWEEN people/hair/car, leaving true alpha in all outdoor window/open-air areas. The cutout must be perfectly still and registered: do not change character scale, camera, perspective, facial identity, or the car's geometry. No ocean, sky, glass reflection, UI or labels baked into transparent background. This is a foreground matte extraction, not a redesign or new illustration. Keep original pixel texture/precision."
+    },
+    {
+      "id": "sea-window-v2",
+      "path": "/Users/xiongmaodefan/.codex/generated_images/01a21c40-2a73-76e3-8839-d45cea40020d/exec-eb43d17c-3e21-4b13-ada1-552bf7c755b5.png",
+      "output": "assets/art/driving-v2/sea-window-v2.png",
+      "transparent": false,
+      "references": [
+        "/Users/xiongmaodefan/Documents/ChatGPT/写作/study-with-me/dist/assets/art/together-listening.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Asset type: empty OUTSIDE SEA PLATE for locked-camera pixel game compositing. Use the RIGHT panel of this reference only for exact color and pixel craft. Generate a complete wide 16:9 image entirely of uninterrupted blue sea with a light-blue clouded sky. Keep the sea horizon at EXACTLY 18 percent of image height from the top, matching the original right-panel horizon. Above it light sky and small pixel clouds, below it only clean calm blue water all the way to bottom. Absolutely NO people, car, windshield, building, coast, trees, boat, text, UI, sun or moon. Modest saturation and crisp fine 2–3 pixel clusters exactly as the original. Water has small scattered horizontal highlights with no large wave, no dramatic perspective distortion. The image should work as a natural subtle looping texture beneath a fixed foreground; avoid recognizable large unique water marks."
+    },
+    {
+      "id": "road-conditions-v2",
+      "path": "/Users/xiongmaodefan/.codex/generated_images/01a21c40-2a73-76e3-8839-d45cea40020d/exec-a9a7848d-e2cc-4d15-8080-a1a0824e101c.png",
+      "output": "assets/art/driving-v2/road-conditions-v2.png",
+      "transparent": false,
+      "references": [
+        "/Users/xiongmaodefan/Documents/ChatGPT/写作/study-with-me/dist/assets/art/driving-v2/road-base-v2.png"
+      ],
+      "prompt": "Use case: lighting-weather. Production pixel-art game WEATHER/TIME ATLAS. EXACT 3 COLUMNS by 3 ROWS of NINE equally-sized separate cells, perfectly registered locked camera in EVERY cell. Columns LEFT TO RIGHT: clear sunny, rainy, snowy. Rows TOP TO BOTTOM: daytime, dusk twilight, night. Every cell has EXACTLY the same geometry, crop, horizon and projection, only weather, ground/sky materials and actual lighting differ. Fine crisp 2-to-3-pixel clusters, refined cozy game art, modest saturation. NO labels, no grid lines or frame borders, no UI or people. This is a directly drawn nine-condition art atlas, NOT one base image with colored filters. All 9 cells must be individually fully illustrated. Each cell is a PORTRAIT coastal road view with proportions 710:941, copied ONLY from the LEFT panel of reference. The right panel with people is NOT included anywhere. In each cell the roadway's vanishing point is EXACTLY x=62.3% of cell width,y=63.2% of cell height; foreground road occupies most lower area, bending to image-right, land/low flower verge to LEFT, calm sea to RIGHT. Same original coastal headland and road-edge contours. No palms/trunks or other near trees anywhere (separate animated sprites added later). No dashed center-line road marks (animated later); keep thin solid road edges. Day clear: original blue-grey dry asphalt, blue sea/sky. Day rain: damp reflective asphalt and puddles following this perspective, dark cloud cover, far rain mist. Day snow: real snow on roadside and road shoulders, partially covered road surface and faint wheel track channels, cold blue-grey cloudy air; open sea remains water, no icebergs. Dusk row: actually painted peach lavender twilight, ocean gentle warm reflection from sun position at 91.6% cell width (a separate sun sprite added later), rainy dusk cloud/rain wet reflections, snowy dusk snow and warm horizon. Night row: real dark-blue night sky and ocean, subdued road ambient light; clear night small restrained stars, rain night low cloud and wet road highlights, snow night visible pale snow edges. NO SUN OR MOON DISK in any cell; disks are separate layers. No vehicles or humans. Keep matched camera in ALL nine cells."
+    },
+    {
+      "id": "sea-conditions-v2",
+      "path": "/Users/xiongmaodefan/.codex/generated_images/01a21c40-2a73-76e3-8839-d45cea40020d/exec-25ddf9b2-2284-4a2f-8a53-de43a02f3cd4.png",
+      "output": "assets/art/driving-v2/sea-conditions-v2.png",
+      "transparent": false,
+      "references": [
+        "/Users/xiongmaodefan/Documents/ChatGPT/写作/study-with-me/dist/assets/art/driving-v2/sea-window-v2.png"
+      ],
+      "prompt": "Use case: lighting-weather. Production pixel-art game WEATHER/TIME ATLAS. EXACT 3 COLUMNS by 3 ROWS of NINE equally-sized separate cells, perfectly registered locked camera in EVERY cell. Columns LEFT TO RIGHT: clear sunny, rainy, snowy. Rows TOP TO BOTTOM: daytime, dusk twilight, night. Every cell has EXACTLY the same geometry, crop, horizon and projection, only weather, ground/sky materials and actual lighting differ. Fine crisp 2-to-3-pixel clusters, refined cozy game art, modest saturation. NO labels, no grid lines or frame borders, no UI or people. This is a directly drawn nine-condition art atlas, NOT one base image with colored filters. All 9 cells must be individually fully illustrated. Each cell is a WIDE near-square open-sea view (matching the right car-window panel proportions 961:941). Absolutely only sky and ocean: no car, people, land, buildings, trees, boats or glass. In EVERY cell the perfectly straight sea horizon is EXACTLY 18% of cell height from the TOP. All ocean below it, all sky above it. Day clear: pale blue small-cloud sky and calm blue water with small pixel wave highlights. Day rain: dark overcast clouds, distant rain curtains, subdued blue-grey slightly rougher sea. Day snow: cold pale grey cloud cover and steel-blue water with faint snowy air. Dusk clear: peach-pink twilight with a defined vertical golden reflection under sun position at x=78% of cell width, no painted sun disk because a separately animated sun will be added. Dusk rain: clouded pink-grey horizon, wet dark water with softer warm reflection. Dusk snow: lavender snow sky, cool sea and muted warm horizon. Night clear: deep blue sky with sparse small stars, dark sea with gentle cold tiny highlights; no moon. Night rain: dark cloud, rain haze and dark water. Night snow: cold dark overcast sky and silvery dim sea. No large waves or recognizable unique water marks. No sun/moon disks anywhere. Every cell camera horizon identical."
+    },
+    {
+      "id": "sun-disk-v2",
+      "path": "/Users/xiongmaodefan/.codex/generated_images/01a21c40-2a73-76e3-8839-d45cea40020d/exec-029df50f-2052-40d6-9248-1931ae6f3339.png",
+      "output": "assets/art/driving-v2/sun-disk-v2.png",
+      "transparent": true,
+      "references": [
+        "/Users/xiongmaodefan/Documents/ChatGPT/写作/study-with-me/dist/assets/art/driving-v2/sea-window-v2.png"
+      ],
+      "prompt": "Use case: stylized-concept. Production pixel-art SUN SPRITE on TRUE TRANSPARENT background, one complete round sunset sun disk centered in a square canvas. A soft pale apricot-gold disk with delicately stepped crisp 2-3 pixel edge matching the fine pixel-game scene in the reference. Flat gentle internal tones, not realistic textured planet; no rays, no halo extending outside the circular silhouette, no landscape or sea/sky, no text. The ENTIRE circular disk must be visible with generous transparent padding. It will later be clipped and moved down behind a separate sea-horizon layer. Warm and restrained rather than saturated orange."
+    },
+    {
+      "id": "car-occupants-v2",
+      "path": "/Users/xiongmaodefan/.codex/generated_images/01a21c40-2a73-76e3-8839-d45cea40020d/exec-148e7083-2326-40da-8fbd-e2f524f2aed3.png",
+      "output": "assets/art/driving-v2/car-occupants-v2.png",
+      "transparent": true,
+      "references": [
+        "/Users/xiongmaodefan/Documents/ChatGPT/写作/study-with-me/dist/assets/art/driving-v2/car-rear-v2.png"
+      ],
+      "prompt": "Use case: identity-preserve. Production game ANIMATION ATLAS on TRUE TRANSPARENT background. EXACTLY 4 COLUMNS by 3 ROWS = TWELVE equal cells. Each cell contains the SAME baby-blue rear-view convertible and same 3 chibi occupants from this reference, same elevated BEHIND chase-camera, car front points UP toward distant road, rear plate 'run with me' nearest viewer. CRITICAL car body, wheels, windshield, tan seats, rear badge, plate, image scale and position are PIXEL-REGISTERED IDENTICAL in all 12 cells. No car motion/bobbing/rotation/perspective change at all. Only tiny occupant hands, mouths and hair change, within existing seat positions. Driver Qing in front LEFT, Minato rear LEFT, Jennifer rear RIGHT; same clothes/head shapes/hair/seatbelts. Empty front passenger seat. Row1 listening, 4 consecutive keyframes: Qing hands on wheel with one finger tap, Minato opens arms slightly and sings visible small profile mouth, Jennifer relaxed little nod; heads stay in place. Row2 watching: Qing checks road, Jennifer leans on sea-side right window, Minato leans slightly inward to see past her; 4 very subtle consecutive keyframes, no seat swap. Row3 resting: Qing has tiny chip at mouth while steering, Jennifer holds unbranded bag labeled 'chips' and chews, Minato lifts clear water bottle to mouth then puts it down over 4 frames. Preserve rear-view from original; do NOT turn the car sideways or draw head-on. All cells same full car canvas and ample transparent padding; no grid lines/labels/background/road/shadows. Refined sharp small pixel clusters. This is actual frame-by-frame bitmap artwork, no motion blur or stretched bodies."
+    }
+  ]
+}
