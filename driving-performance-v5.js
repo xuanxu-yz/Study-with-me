@@ -39,6 +39,13 @@ class DrivingPerformanceV5 extends global.DrivingHairV4{
  this._patch(g,this.steeringClean,[500/this.steeringClean.width,0,0,301/this.steeringClean.height,790,640],[[1051,818],[1084,799],[1225,806],[1232,883],[1170,921],[1051,930]]);
  const clean=normalize(data[action+'-clean']||await loadImage(await resolve('assets/art/driving-v4/hair-'+action+'-clean-v4.png')));
  const base=make(W,H),bc=base.getContext('2d');bc.drawImage(master,0,0);clipped(bc,def.hairPolygons,()=>{bc.clearRect(0,0,W,H);bc.drawImage(clean,0,0);});clipped(bc,def.rootUnderlay||[],()=>bc.drawImage(master,0,0));
+ // The hairless backing must not cut an opening through the nape, or keep
+ // a second, shifted profile underneath the approved native face.
+ const support=action==='watching'?[[1056,198],[1188,198],[1188,338],[1056,338]]:[[1012,264],[1049,270],[1052,294],[1038,318],[1016,332],[997,330],[997,302]];
+ clipped(bc,[support],()=>{if(action==='watching')bc.clearRect(0,0,W,H);bc.drawImage(master,0,0);});
+ // Native source PNGs carry 251-254 alpha even in solid hair/skin. Seal only
+ // the interior of this support; keep the real silhouette's soft edge intact.
+ const x0=Math.min(...support.map(p=>p[0])),y0=Math.min(...support.map(p=>p[1])),sw=Math.max(...support.map(p=>p[0]))-x0,sh=Math.max(...support.map(p=>p[1]))-y0,mask=make(sw,sh),mg=mask.getContext('2d');mg.fillStyle='#fff';polygon(mg,support.map(([x,y])=>[x-x0,y-y0]));mg.fill();const allowed=mg.getImageData(0,0,sw,sh).data,source=g.getImageData(x0,y0,sw,sh).data,sealed=bc.getImageData(x0,y0,sw,sh);for(let k=3;k<allowed.length;k+=4)if(allowed[k]===255&&source[k]>=240)sealed.data[k]=255;bc.putImageData(sealed,x0,y0);
  // The original Jennifer foreground contains Qing's fixed hair tips. Rebuild
  // only that overlap from the hairless backing before drawing her moving hair.
  const front=make(W,H),fc=front.getContext('2d');clipped(fc,def.foreground.slice(0,action==='watching'?6:6),()=>fc.drawImage(master,0,0));
@@ -63,6 +70,10 @@ class DrivingPerformanceV5 extends global.DrivingHairV4{
  g.clearRect(0,0,W,H);g.imageSmoothingEnabled=false;g.drawImage(scene.base,0,0);
  for(const l of scene.layers.filter(l=>l.id!=='qing'))this._hair(g,l,info.index);
  g.drawImage(scene.front,0,0);
+ // Keep the original collar in front of Minato's windblown nape hair.
+ // Jennifer's lower jaw uses one continuous native face, not two cutouts.
+ if(info.action==='listening')clipped(g,[[[998,321],[1045,303],[1085,304],[1126,327],[1128,365],[1082,375],[1045,383],[996,365]]],()=>g.drawImage(scene.master,0,0));
+ if(info.action==='resting')clipped(g,[[[1355,332],[1385,317],[1436,312],[1453,327],[1453,369],[1444,381],[1418,379],[1413,365],[1394,365],[1375,357],[1362,350],[1354,341]]],()=>g.drawImage(scene.base,0,0));
  this._hair(g,scene.layers.find(l=>l.id==='qing'),info.index);
  const bangIndex=Math.floor(((time%2400)+2400)%2400/300),head=this.heads[info.action==='watching'?'watching':'listening'][bangIndex];
  // Feather only the cropped back-hair borders into the complete wind layer.

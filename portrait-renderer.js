@@ -56,7 +56,7 @@ class DrawnFrameAtlas{
 }
 class PortraitRenderer{
  constructor(target){this.canvas=target;this.ctx=target.getContext('2d');this.width=1672;this.height=941;this.dpr=1;this.frames=new DrawnFrameAtlas();this.minato=new global.MinatoNearV4();this.soloNear=global.NearSceneV7?new global.NearSceneV7():null;this.lastBounds=null;this.errors={};}
- async load(resolve,scene){const resolver=typeof resolve==='function'?resolve:x=>(global.STUDY_ASSETS||{})[x]||x;const tasks=[this.soloNear.load(resolver,scene)];if(!scene||scene==='qing')tasks.push(this.frames.loadOpening(resolver));return Promise.all(tasks);}
+ async load(resolve,scene){const resolver=typeof resolve==='function'?resolve:x=>(global.STUDY_ASSETS||{})[x]||x;const tasks=[this.soloNear.load(resolver,scene)];return Promise.all(tasks);}
 
  resize(width,height){this.width=width;this.height=height;this.canvas.width=width;this.canvas.height=height;this.ctx.imageSmoothingEnabled=false;return this;}
  render(timestamp,o={}){const c=this.ctx,w=this.width,h=this.height;c.clearRect(0,0,w,h);this.lastBounds=null;if(o.scene==='together')return;if(this.soloNear?.images[o.scene]){const rect={x:w*(o.split||.425),y:0,width:w*(1-(o.split||.425)),height:h};this.lastBounds=this.soloNear.draw(c,o,rect);return;}if(o.scene==='minato'&&this.minato.ready){this.lastBounds=this.minato.draw(c,o,{x:w*(o.split||.425),y:0,width:w*(1-(o.split||.425)),height:h});return;}const a=o.anchor||{};c.save();c.beginPath();c.rect(w*(o.split||.425),0,w,h);c.clip();

@@ -225,7 +225,7 @@
       if (!source) return false;
       ctx.save();
       ctx.imageSmoothingEnabled = false;
-      ctx.drawImage(source, ...cell.crop, 0, 0, width * split, height);
+      if(state.scene==='minato'&&global.WindowWeatherV8.diffuse(state))ctx.filter=global.WindowWeatherV8.diffuse(state);ctx.drawImage(source, ...cell.crop, 0, 0, width * split, height);
       ctx.restore();
       return true;
     }

@@ -44,15 +44,16 @@ class CompanionState{
   if(m.until>time&&!this.state.pom?.active)return 'angry';if(m.happyUntil>time)return 'happy';
   if(this.state.pom?.active&&this.state.pom.phase==='focus')return this.state.action;
   if(m.manualUntil>time&&m.manual)return m.manual;
+  if(id==='qing')return 'idle-b';
   if(m.idleUntil<=time){m.idle=this.random()<.5?'idle-a':'idle-b';m.idleUntil=time+(90+this.random()*210)*1000;this.save();}
   return m.idle;
  }
  moodReason(id=this.state.scene){if(this.state.pom?.active)return '';const m=this.state.moods[id];return m&&m.until>this.now()?m.reason:'';}
  visualState(id=this.state.scene,reviewAction=null){
-  const action=(this.state.pom?.active&&reviewAction==='angry'?null:reviewAction)||this.effectiveAction(id),time=this.now();let timeline=this.state.timelines[id];
+  const requested=(this.state.pom?.active&&reviewAction==='angry'?null:reviewAction)||this.effectiveAction(id),action=id==='qing'&&requested==='idle-a'?'idle-b':requested,time=this.now();let timeline=this.state.timelines[id];
   if(!timeline||timeline.action!==action){timeline=this.state.timelines[id]={action,startedAt:time};this.save();}
-  const elapsed=Math.max(0,time-timeline.startedAt),cycleMs=action==='happy'?1200:id==='qing'&&action==='idle-a'?6800:action==='idle-a'&&id==='jennifer'?1200:action==='writing'?3200:action==='typing'?1200:4000;
-  return {scene:id,action,startedAt:timeline.startedAt,elapsed,cycleMs,progress:(elapsed%cycleMs)/cycleMs,frameIndex:Math.min(3,Math.floor((elapsed%cycleMs)/cycleMs*4)),outfit:id,prop:action==='typing'?'laptop':action==='writing'?'notebook':action==='reading'?'book':action==='idle-a'&&id==='jennifer'?'guitar':null,windowOpen:id==='qing'&&action==='idle-a'?Math.min(1,elapsed/1600):0,weather:this.state.weather,period:this.state.period,windDirection:this.state.windDirection,weatherElapsed:Math.max(0,time-this.state.environmentStartedAt),periodElapsed:Math.max(0,time-this.state.periodStartedAt),sunsetProgress:this.state.period==='dusk'?Math.min(1,Math.max(0,time-this.state.periodStartedAt)/180000):0,travelElapsed:Math.max(0,time-this.state.travelStartedAt)};
+  const elapsed=Math.max(0,time-timeline.startedAt),cycleMs=action==='happy'?1200:action==='idle-a'&&id==='jennifer'?1200:action==='writing'?3200:action==='typing'?1200:4000;
+  return {scene:id,action,startedAt:timeline.startedAt,elapsed,cycleMs,progress:(elapsed%cycleMs)/cycleMs,frameIndex:Math.min(3,Math.floor((elapsed%cycleMs)/cycleMs*4)),outfit:id,prop:action==='typing'?'laptop':action==='writing'?'notebook':action==='reading'?'book':action==='idle-a'&&id==='jennifer'?'guitar':null,windowOpen:0,weather:this.state.weather,period:this.state.period,windDirection:this.state.windDirection,weatherElapsed:Math.max(0,time-this.state.environmentStartedAt),periodElapsed:Math.max(0,time-this.state.periodStartedAt),sunsetProgress:this.state.period==='dusk'?Math.min(1,Math.max(0,time-this.state.periodStartedAt)/180000):0,travelElapsed:Math.max(0,time-this.state.travelStartedAt)};
  }
  tick(){
   const time=this.now();let changed=false;const p=this.state.pom;

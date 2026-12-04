@@ -23,7 +23,7 @@ ctx.save();ctx.beginPath();for(const poly of panes){poly.forEach(([px,py],i)=>i?
 _nativeMinatoGlass(ctx,state,room,width,height,split){
 const groups=room.getGeometry(state,split)?.glassGroups;if(!groups)return;ctx.save();ctx.beginPath();for(const p of groups.flat()){p.forEach(([x,y],i)=>i?ctx.lineTo(x*width,y*height):ctx.moveTo(x*width,y*height));ctx.closePath();}ctx.clip();
 // Keep the original complete coastal drawing, with its own depth and perspective.
-if(state.weather==='snowy')global.WindowWeatherV8.snow(ctx,width*split,height);else{ctx.fillStyle='rgba(225,238,245,.42)';for(let i=0;i<65;i++)ctx.fillRect((i*83+31)%Math.round(width*split),(i*i*41+89)%height,1+i%2,2+i%3);}ctx.restore();return{static:true,originalCoast:true};}
+global.WindowWeatherV8.marks(ctx,state.weather,[40,105,width*split*.72,height*.56]);ctx.restore();return{static:true,originalCoast:true};}
 getWindowMeta(state,split=.425){const index=Math.max(0,WEATHER.indexOf(state.weather)),g=GEOMETRY[state.scene]?.[index];if(!g)return null;const poly=p=>p.map(([x,y])=>[x*split,y]),polygon=poly(g.polygon),occluders=g.occluders.map(poly);return{...g,polygon,opening:polygon,clip:polygon,occluders,frameRegions:occluders,person:{...g.person,x:g.person.x*split},normalized:true};}
 }
 ExteriorScenesV4.ASSETS=Object.values(FILES).flatMap(x=>Object.values(x));global.ExteriorScenesV4=ExteriorScenesV4;
