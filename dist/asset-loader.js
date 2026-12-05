@@ -1,0 +1,6 @@
+/* Local-file canvas-safe assets, one PNG per script, loaded only on demand.
+   The HTML never parses a monolithic base64 object. HTTP preview uses PNGs. */
+(function(g){'use strict';const urls=new Map(),pending=new Map();
+g.StudyAssetRegistry={register(path,base64){const raw=atob(base64),bytes=new Uint8Array(raw.length);for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);urls.set(path,URL.createObjectURL(new Blob([bytes],{type:'image/png'})));}};
+g.studyAssetURL=function(path){if(g.STUDY_ASSETS?.[path])return Promise.resolve(g.STUDY_ASSETS[path]);if(!(g.STUDY_PACKED_ASSETS||location.protocol==='file:')||!path.endsWith('.png'))return Promise.resolve(path);if(urls.has(path))return Promise.resolve(urls.get(path));if(pending.has(path))return pending.get(path);const promise=new Promise((ok,no)=>{const script=document.createElement('script');script.src=path+'.asset.js';script.onload=()=>{script.remove();pending.delete(path);urls.has(path)?ok(urls.get(path)):no(Error('Asset did not register: '+path));};script.onerror=()=>{script.remove();pending.delete(path);no(Error('Missing local asset package: '+path));};document.head.append(script);});pending.set(path,promise);return promise;};
+})(window);

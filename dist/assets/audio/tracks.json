@@ -1,0 +1,90 @@
+[
+  {
+    "id": "dream-culture",
+    "title": "Dream Culture",
+    "artist": "Kevin MacLeod",
+    "src": "assets/audio/dream-culture.mp3",
+    "scenes": [
+      "qing",
+      "jennifer"
+    ],
+    "license": "CC BY 4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1300046",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Unmodified source audio; in-game playback volume and repeat controls only.",
+    "downloadUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dream%20Culture.mp3",
+    "genre": "Ambient piano",
+    "duration": 214,
+    "fileBytes": 8576659
+  },
+  {
+    "id": "lobby-time",
+    "title": "Lobby Time",
+    "artist": "Kevin MacLeod",
+    "src": "assets/audio/lobby-time.mp3",
+    "scenes": [
+      "qing",
+      "minato"
+    ],
+    "license": "CC BY 4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1600054",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Unmodified source audio; in-game playback volume and repeat controls only.",
+    "downloadUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lobby%20Time.mp3",
+    "genre": "Lounge jazz",
+    "duration": 193,
+    "fileBytes": 6184700
+  },
+  {
+    "id": "easy-lemon",
+    "title": "Easy Lemon",
+    "artist": "Kevin MacLeod",
+    "src": "assets/audio/easy-lemon.mp3",
+    "scenes": [
+      "jennifer",
+      "minato"
+    ],
+    "license": "CC BY 4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1200076",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Unmodified source audio; in-game playback volume and repeat controls only.",
+    "downloadUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Easy%20Lemon.mp3",
+    "genre": "Relaxed instrumental",
+    "duration": 126,
+    "fileBytes": 5057420
+  },
+  {
+    "id": "funky-house",
+    "title": "Funky House",
+    "artist": "Of Far Different Nature",
+    "src": "assets/audio/funky-house.mp3",
+    "scenes": [
+      "together"
+    ],
+    "license": "CC0 1.0",
+    "source": "https://opengameart.org/content/funky-house",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "changes": "Unmodified source audio; in-game playback volume and repeat controls only.",
+    "downloadUrl": "https://opengameart.org/sites/default/files/Of%20Far%20Different%20Nature%20-%20Funky%20House%20%28CC0%29_0.mp3",
+    "genre": "Summer tropical house",
+    "duration": 0,
+    "fileBytes": 2753263
+  },
+  {
+    "id": "cipher",
+    "title": "Cipher",
+    "artist": "Kevin MacLeod",
+    "src": "assets/audio/cipher.mp3",
+    "scenes": [
+      "together"
+    ],
+    "license": "CC BY 4.0",
+    "source": "https://incompetech.com/music/royalty-free/index.html?Search=Search&isrc=USUAN1100844",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Unmodified source audio; in-game playback volume and repeat controls only.",
+    "downloadUrl": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cipher2.mp3",
+    "genre": "Bright R&B / electronica",
+    "duration": 231,
+    "fileBytes": 9252699
+  }
+]
