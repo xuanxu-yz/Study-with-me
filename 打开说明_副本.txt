@@ -1,0 +1,10 @@
+Study with me · V10 · 2026-11-30
+
+完整解压后，用浏览器打开 Study-with-me.html。dist 文件夹与 HTML 必须保留在同一目录，勿只复制 HTML。
+Scene-drafts.html：本轮局部修订画面与动态片段。
+Driving-hair-frames.html：开车海面轻微流动与前景遮挡预览。
+Animation-frames.html：与游戏一致的四个人物动作阶段，房间布景固定。
+Motion-preview.html：同一个游戏，额外提供可展开的验收选项。
+
+HTML 继续使用约 7.3 KB 的轻量入口，图片与音乐按需载入。现有发丝帧数不增加。
+本轮浏览器预览服务不可用，尚未重新通过浏览器观察；已用游戏同一套绘制逻辑检查画面与动画片段，详情见 ACCEPTANCE.md。
